@@ -1,0 +1,6 @@
+{
+  "name": "Try Not to Laugh: Final Boss",
+  "description": "Biometric comedy endurance arena powered by Presage SmartSpectra telemetry, separating live creator sensing and Beta video analysis from zero-camera viewer playback.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
